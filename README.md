@@ -1,4 +1,4 @@
-# FusionMalformation-Face
+# Projet WorkShop IA Déformation et Malformation du visage
 
 Notre projet consiste à déformer notre visage avec différents filtres en direct grâce à la caméra de notre ordinateur. La déformation du visage doit être dérangeante, voire horrifique. Le but est d'avoir une déformation qui n'embellit pas le visage, mais qui le rend au contraire étrange. On a voulu dénoncer le fait que lorsqu'on demande de générer une image avec l’IA, celle-ci peut être totalement ratée et ne pas du tout correspond à notre demande de base. C'est d'ailleurs ce qu'on a essayé, avec Chat GPT, le résultat  ne correspondait pas à ce qu'on lui avait demandé et restait assez aléatoire. Cela montre aussi qu'on a beau écrire une demande, une volonté, le résultat ne peut pas être garanti. Nous, on a voulu pousser le concept au plus loin en incorporant directement les filtres sur une caméra pour ajouter en plus du mouvement avec la tête et un résultat en instantané sur nous.
 
